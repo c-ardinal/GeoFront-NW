@@ -1,4 +1,4 @@
-FROM python:3.12-slim@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 # PyYAML: the device inventory is a hand-edited YAML file; the stdlib has no YAML parser.
 # argon2-cffi (+ its pinned dependencies, binary wheels for amd64 and arm64): argon2id password hashes for Authelia's
 # users file (tools user); the stdlib has no argon2.
